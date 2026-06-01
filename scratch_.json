@@ -1,0 +1,1423 @@
+{
+  "meta": {
+    "version": "5.0_Complete",
+    "description": "全场景极致深度旅行物品清单数据库"
+  },
+  "universal_essentials": {
+    "description": "无论去哪里、去多久都必须携带的基础物品（核心层）",
+    "items": [
+      {
+        "name": "身份证/护照/签证/驾照原件",
+        "category": "must_have"
+      },
+      {
+        "name": "证件复印件/电子备份(存手机/云端)",
+        "category": "must_have"
+      },
+      {
+        "name": "手机",
+        "category": "must_have"
+      },
+      {
+        "name": "手机充电器+数据线(建议备2根，防止丢失)",
+        "category": "must_have"
+      },
+      {
+        "name": "充电宝(符合航空规定，优先选择数显款)",
+        "category": "must_have"
+      },
+      {
+        "name": "个人常用处方药(足量携带+留存处方单)",
+        "category": "must_have"
+      },
+      {
+        "name": "小额现金/信用卡",
+        "category": "must_have"
+      },
+      {
+        "name": "家门钥匙/备用钥匙",
+        "category": "must_have"
+      },
+      {
+        "name": "干纸巾/湿纸巾/消毒湿巾/酒精棉片",
+        "category": "must_have"
+      },
+      {
+        "name": "备用口罩若干",
+        "category": "must_have"
+      },
+      {
+        "name": "U型枕/眼罩/耳塞(出行舒适三件套)",
+        "category": "recommended"
+      },
+      {
+        "name": "折叠水杯/保温杯",
+        "category": "optional"
+      },
+      {
+        "name": "便携针线包+备用纽扣",
+        "category": "optional"
+      },
+      {
+        "name": "小型折叠衣架/便携晾衣绳",
+        "category": "optional"
+      },
+      {
+        "name": "备用框架眼镜/隐形眼镜及护理液",
+        "category": "recommended"
+      },
+      {
+        "name": "纸质行程单/酒店预订确认单",
+        "category": "recommended"
+      },
+      {
+        "name": "签字笔(填写入境卡使用)",
+        "category": "optional"
+      },
+      {
+        "name": "指甲刀/修眉刀",
+        "category": "optional"
+      },
+      {
+        "name": "塑料袋/密封袋(分类收纳脏衣物)",
+        "category": "must_have"
+      }
+    ]
+  },
+  "weather_items": {
+    "sunny_hot": {
+      "trigger": ["高温", "炎热", "晴天", "暴晒", "夏季", "30℃以上"],
+      "items": [
+        {
+          "name": "高倍数防晒霜(SPF50+/PA+++)",
+          "category": "must_have"
+        },
+        {
+          "name": "晒后修复芦荟胶/补水面膜",
+          "category": "recommended"
+        },
+        {
+          "name": "大帽檐遮阳帽/棒球帽",
+          "category": "must_have"
+        },
+        {
+          "name": "防紫外线墨镜",
+          "category": "must_have"
+        },
+        {
+          "name": "透气速干衣物(棉麻/运动面料)",
+          "category": "must_have"
+        },
+        {
+          "name": "便携手持小风扇",
+          "category": "optional"
+        },
+        {
+          "name": "防晒衣/冰袖",
+          "category": "recommended"
+        },
+        {
+          "name": "人字拖/透气凉鞋",
+          "category": "recommended"
+        },
+        {
+          "name": "止汗露/走珠液",
+          "category": "optional"
+        },
+        {
+          "name": "清凉油/薄荷膏",
+          "category": "optional"
+        },
+        {
+          "name": "防晒口罩/防晒面罩",
+          "category": "recommended"
+        },
+        {
+          "name": "降温喷雾/冰凉贴",
+          "category": "optional"
+        },
+        {
+          "name": "备用T恤(出汗多时换洗)",
+          "category": "recommended"
+        },
+        {
+          "name": "补水喷雾",
+          "category": "optional"
+        },
+        {
+          "name": "防水手机袋(水上活动使用)",
+          "category": "recommended"
+        }
+      ]
+    },
+    "rainy": {
+      "trigger": ["降雨", "阵雨", "梅雨", "台风季", "潮湿天气"],
+      "items": [
+        {
+          "name": "抗风折叠雨伞",
+          "category": "must_have"
+        },
+        {
+          "name": "一次性/便携款雨衣",
+          "category": "recommended"
+        },
+        {
+          "name": "防水鞋套/雨靴",
+          "category": "recommended"
+        },
+        {
+          "name": "防水背包罩/大号防水塑料袋",
+          "category": "must_have"
+        },
+        {
+          "name": "速干毛巾",
+          "category": "recommended"
+        },
+        {
+          "name": "备用衣物(多套内衣、袜子)",
+          "category": "must_have"
+        },
+        {
+          "name": "衣物防水收纳袋",
+          "category": "optional"
+        },
+        {
+          "name": "湿衣物专用防水袋",
+          "category": "recommended"
+        },
+        {
+          "name": "鞋类防水喷雾",
+          "category": "optional"
+        },
+        {
+          "name": "便携吹风机(酒店未配备时使用)",
+          "category": "optional"
+        },
+        {
+          "name": "防滑拖鞋",
+          "category": "recommended"
+        },
+        {
+          "name": "除霉湿巾",
+          "category": "optional"
+        },
+        {
+          "name": "防水休闲鞋/洞洞鞋",
+          "category": "recommended"
+        },
+        {
+          "name": "干发帽",
+          "category": "optional"
+        }
+      ]
+    },
+    "snow_cold": {
+      "trigger": ["降雪", "严寒", "低温", "零下气温", "冬季", "北方冬季", "冰雪地区"],
+      "items": [
+        {
+          "name": "德绒保暖内衣/发热衣",
+          "category": "must_have"
+        },
+        {
+          "name": "长款加厚羽绒服",
+          "category": "must_have"
+        },
+        {
+          "name": "防风裤/加绒长裤",
+          "category": "must_have"
+        },
+        {
+          "name": "防滑保暖雪地靴",
+          "category": "must_have"
+        },
+        {
+          "name": "毛线帽/护耳帽",
+          "category": "must_have"
+        },
+        {
+          "name": "触屏保暖手套",
+          "category": "must_have"
+        },
+        {
+          "name": "厚围巾/围脖",
+          "category": "recommended"
+        },
+        {
+          "name": "暖宝宝/发热贴(可贴衣物、手机)",
+          "category": "recommended"
+        },
+        {
+          "name": "高保湿面霜/护手霜/润唇膏",
+          "category": "must_have"
+        },
+        {
+          "name": "保温杯",
+          "category": "recommended"
+        },
+        {
+          "name": "冰爪/防滑鞋钉",
+          "category": "optional"
+        },
+        {
+          "name": "加厚羊毛袜",
+          "category": "must_have"
+        },
+        {
+          "name": "防静电喷雾",
+          "category": "optional"
+        },
+        {
+          "name": "耳罩",
+          "category": "optional"
+        },
+        {
+          "name": "手机低温防护套",
+          "category": "recommended"
+        },
+        {
+          "name": "保暖护膝",
+          "category": "optional"
+        }
+      ]
+    },
+    "windy": {
+      "trigger": ["大风", "强风", "海边大风", "风口地带"],
+      "items": [
+        {
+          "name": "防风外套/冲锋衣",
+          "category": "must_have"
+        },
+        {
+          "name": "带防风绳帽子(防止被风吹落)",
+          "category": "recommended"
+        },
+        {
+          "name": "防风沙口罩/面罩",
+          "category": "recommended"
+        },
+        {
+          "name": "修身衣物(避免宽松裙装)",
+          "category": "optional"
+        },
+        {
+          "name": "防风沙护目镜",
+          "category": "optional"
+        },
+        {
+          "name": "润肤乳(预防皮肤干裂)",
+          "category": "recommended"
+        },
+        {
+          "name": "发带/发箍(固定头发)",
+          "category": "optional"
+        }
+      ]
+    },
+    "high_uv": {
+      "trigger": ["高原", "强紫外线", "拉萨", "西藏", "青海", "高海拔地区"],
+      "items": [
+        {
+          "name": "专业防水抗汗防晒霜",
+          "category": "must_have"
+        },
+        {
+          "name": "偏光防紫外线专业墨镜",
+          "category": "must_have"
+        },
+        {
+          "name": "红景天(提前服用)/布洛芬(缓解高原头痛)",
+          "category": "recommended"
+        },
+        {
+          "name": "便携式氧气瓶",
+          "category": "optional"
+        },
+        {
+          "name": "润唇膏(预防唇部干裂)",
+          "category": "must_have"
+        },
+        {
+          "name": "宽檐防晒帽",
+          "category": "must_have"
+        },
+        {
+          "name": "血氧仪(监测身体状态)",
+          "category": "optional"
+        },
+        {
+          "name": "葡萄糖口服液(快速补充体力)",
+          "category": "recommended"
+        },
+        {
+          "name": "防晒面罩",
+          "category": "recommended"
+        }
+      ]
+    },
+    "humid": {
+      "trigger": ["潮湿", "闷热", "回南天", "热带雨林", "东南亚地区"],
+      "items": [
+        {
+          "name": "除湿袋/干燥剂",
+          "category": "optional"
+        },
+        {
+          "name": "强效驱蚊喷雾(含DEET成分)",
+          "category": "must_have"
+        },
+        {
+          "name": "止痒膏/风油精",
+          "category": "recommended"
+        },
+        {
+          "name": "多双备用袜子(防止受潮发霉)",
+          "category": "recommended"
+        },
+        {
+          "name": "便携抗菌洗衣液/肥皂片",
+          "category": "optional"
+        },
+        {
+          "name": "爽身粉",
+          "category": "optional"
+        },
+        {
+          "name": "防水收纳袋(避免衣物受潮)",
+          "category": "recommended"
+        },
+        {
+          "name": "便携手持小风扇",
+          "category": "optional"
+        },
+        {
+          "name": "一次性内裤",
+          "category": "recommended"
+        }
+      ]
+    },
+    "dry": {
+      "trigger": ["气候干燥", "西北", "沙漠", "秋季干燥"],
+      "items": [
+        {
+          "name": "高保湿护肤套装",
+          "category": "must_have"
+        },
+        {
+          "name": "鼻腔喷雾/润鼻油(缓解鼻腔干燥)",
+          "category": "recommended"
+        },
+        {
+          "name": "大容量保温水壶",
+          "category": "must_have"
+        },
+        {
+          "name": "补水面膜",
+          "category": "optional"
+        },
+        {
+          "name": "身体乳",
+          "category": "recommended"
+        },
+        {
+          "name": "润喉糖",
+          "category": "optional"
+        },
+        {
+          "name": "护手霜",
+          "category": "must_have"
+        },
+        {
+          "name": "静电消除器",
+          "category": "optional"
+        }
+      ]
+    },
+    "fog_haze": {
+      "trigger": ["雾霾", "沙尘天气", "空气污染", "空气质量差"],
+      "items": [
+        {
+          "name": "N95/KN95防护口罩",
+          "category": "must_have"
+        },
+        {
+          "name": "微型便携式空气净化器",
+          "category": "optional"
+        },
+        {
+          "name": "一次性洗脸巾",
+          "category": "recommended"
+        },
+        {
+          "name": "防护目镜",
+          "category": "optional"
+        },
+        {
+          "name": "鼻腔清洗器",
+          "category": "optional"
+        }
+      ]
+    }
+  },
+  "activity_items": {
+    "hiking_camping": {
+      "trigger": ["登山", "徒步", "露营", "野外出行", "爬山", "户外穿越"],
+      "items": [
+        {
+          "name": "磨合完毕的专业登山鞋/徒步鞋",
+          "category": "must_have"
+        },
+        {
+          "name": "双登山杖",
+          "category": "recommended"
+        },
+        {
+          "name": "护膝",
+          "category": "recommended"
+        },
+        {
+          "name": "头灯/手电筒(配备备用电池)",
+          "category": "must_have"
+        },
+        {
+          "name": "大容量充电宝(20000mAh及以上)",
+          "category": "must_have"
+        },
+        {
+          "name": "急救包(含创可贴、消毒片、绷带、止痛药)",
+          "category": "must_have"
+        },
+        {
+          "name": "多功能刀具/工具钳",
+          "category": "optional"
+        },
+        {
+          "name": "帐篷/睡袋/防潮垫",
+          "category": "must_have"
+        },
+        {
+          "name": "高热量干粮(能量棒、巧克力、牛肉干)",
+          "category": "recommended"
+        },
+        {
+          "name": "救生哨",
+          "category": "optional"
+        },
+        {
+          "name": "打火机/防水火柴",
+          "category": "optional"
+        },
+        {
+          "name": "净水片/便携净水器",
+          "category": "recommended"
+        },
+        {
+          "name": "驱兽用品",
+          "category": "optional"
+        },
+        {
+          "name": "指南针/离线导航地图",
+          "category": "recommended"
+        },
+        {
+          "name": "便携炉具/气罐",
+          "category": "optional"
+        },
+        {
+          "name": "工兵铲",
+          "category": "optional"
+        },
+        {
+          "name": "电子产品专用防水袋",
+          "category": "must_have"
+        },
+        {
+          "name": "速干衣裤",
+          "category": "must_have"
+        },
+        {
+          "name": "抓绒衣(保暖中层)",
+          "category": "recommended"
+        }
+      ]
+    },
+    "beach_island": {
+      "trigger": ["海滩", "海岛", "游泳", "潜水", "冲浪", "海边出行"],
+      "items": [
+        {
+          "name": "泳衣/泳裤(建议备2套轮换)",
+          "category": "must_have"
+        },
+        {
+          "name": "挂脖式防水手机袋",
+          "category": "must_have"
+        },
+        {
+          "name": "沙滩鞋/人字拖",
+          "category": "must_have"
+        },
+        {
+          "name": "大浴巾/速干沙滩巾",
+          "category": "recommended"
+        },
+        {
+          "name": "浮潜三宝(面罩、呼吸管、脚蹼)",
+          "category": "optional"
+        },
+        {
+          "name": "手机/相机防水壳",
+          "category": "recommended"
+        },
+        {
+          "name": "沙滩包/网兜",
+          "category": "optional"
+        },
+        {
+          "name": "泳镜/泳帽",
+          "category": "recommended"
+        },
+        {
+          "name": "干湿分离防水袋",
+          "category": "must_have"
+        },
+        {
+          "name": "沙滩垫",
+          "category": "optional"
+        },
+        {
+          "name": "防晒泥/防晒棒",
+          "category": "recommended"
+        },
+        {
+          "name": "便携沙滩椅",
+          "category": "optional"
+        },
+        {
+          "name": "水下相机/运动相机",
+          "category": "optional"
+        },
+        {
+          "name": "沙滩玩具(挖沙工具)",
+          "category": "optional"
+        },
+        {
+          "name": "防鲨手环",
+          "category": "optional"
+        }
+      ]
+    },
+    "skiing": {
+      "trigger": ["滑雪", "雪场游玩", "玩雪活动"],
+      "items": [
+        {
+          "name": "滑雪服/速干保暖内衣",
+          "category": "must_have"
+        },
+        {
+          "name": "长筒加厚滑雪袜",
+          "category": "must_have"
+        },
+        {
+          "name": "防雾增光滑雪镜",
+          "category": "must_have"
+        },
+        {
+          "name": "滑雪护具(护臀、护膝、护腕)",
+          "category": "recommended"
+        },
+        {
+          "name": "防水保暖滑雪手套",
+          "category": "must_have"
+        },
+        {
+          "name": "防风防晒面罩",
+          "category": "recommended"
+        },
+        {
+          "name": "滑雪头盔",
+          "category": "must_have"
+        },
+        {
+          "name": "滑雪板/固定器",
+          "category": "optional"
+        },
+        {
+          "name": "滑雪杖",
+          "category": "optional"
+        },
+        {
+          "name": "专用滑雪包",
+          "category": "recommended"
+        },
+        {
+          "name": "防冻护脸",
+          "category": "recommended"
+        },
+        {
+          "name": "暖足贴",
+          "category": "optional"
+        }
+      ]
+    },
+    "business": {
+      "trigger": ["商务出行", "出差", "会议", "展会", "商务谈判"],
+      "items": [
+        {
+          "name": "正装/西装/职业套装",
+          "category": "must_have"
+        },
+        {
+          "name": "正装皮鞋/备用鞋带",
+          "category": "must_have"
+        },
+        {
+          "name": "名片夹及足量名片",
+          "category": "must_have"
+        },
+        {
+          "name": "笔记本电脑及电源适配器",
+          "category": "must_have"
+        },
+        {
+          "name": "全球通用多功能转换插头",
+          "category": "must_have"
+        },
+        {
+          "name": "激光翻页笔",
+          "category": "optional"
+        },
+        {
+          "name": "便携挂烫机/衣物除皱喷雾",
+          "category": "optional"
+        },
+        {
+          "name": "记事本+签字笔",
+          "category": "recommended"
+        },
+        {
+          "name": "便携茶具/挂耳咖啡",
+          "category": "optional"
+        },
+        {
+          "name": "名片扫描工具",
+          "category": "optional"
+        },
+        {
+          "name": "备用领带/装饰丝巾",
+          "category": "recommended"
+        },
+        {
+          "name": "轻便公文包",
+          "category": "must_have"
+        },
+        {
+          "name": "降噪耳机(办公/出行使用)",
+          "category": "recommended"
+        },
+        {
+          "name": "便携打印机",
+          "category": "optional"
+        }
+      ]
+    },
+    "city_walk": {
+      "trigger": ["城市游览", "逛街", "逛博物馆", "人文打卡", "探店"],
+      "items": [
+        {
+          "name": "舒适防滑运动鞋/板鞋",
+          "category": "must_have"
+        },
+        {
+          "name": "防盗轻便双肩包/斜挎包",
+          "category": "must_have"
+        },
+        {
+          "name": "交通卡/零钱包",
+          "category": "recommended"
+        },
+        {
+          "name": "自拍杆/三脚架",
+          "category": "optional"
+        },
+        {
+          "name": "便携环保购物袋",
+          "category": "optional"
+        },
+        {
+          "name": "防磨脚舒适袜子",
+          "category": "recommended"
+        },
+        {
+          "name": "城市地图/导览APP",
+          "category": "recommended"
+        },
+        {
+          "name": "便携水杯",
+          "category": "optional"
+        },
+        {
+          "name": "防磨脚贴/创可贴",
+          "category": "must_have"
+        },
+        {
+          "name": "便携手持小风扇",
+          "category": "optional"
+        },
+        {
+          "name": "大容量充电宝(拍照耗电较快)",
+          "category": "must_have"
+        }
+      ]
+    },
+    "photography": {
+      "trigger": ["摄影", "拍照采风", "单反/微单出行"],
+      "items": [
+        {
+          "name": "相机机身及镜头组",
+          "category": "must_have"
+        },
+        {
+          "name": "多块备用电池",
+          "category": "must_have"
+        },
+        {
+          "name": "多张大容量存储卡",
+          "category": "must_have"
+        },
+        {
+          "name": "三脚架/独脚架",
+          "category": "recommended"
+        },
+        {
+          "name": "相机清洁套装(气吹、镜头纸)",
+          "category": "recommended"
+        },
+        {
+          "name": "移动硬盘(照片备份)",
+          "category": "recommended"
+        },
+        {
+          "name": "大号相机防雨罩",
+          "category": "optional"
+        },
+        {
+          "name": "灰卡/色卡",
+          "category": "optional"
+        },
+        {
+          "name": "镜头笔",
+          "category": "recommended"
+        },
+        {
+          "name": "快门线",
+          "category": "optional"
+        },
+        {
+          "name": "相机内胆包",
+          "category": "recommended"
+        }
+      ]
+    },
+    "family_kids": {
+      "trigger": ["亲子出行", "带娃出游", "儿童随行", "婴儿出行"],
+      "items": [
+        {
+          "name": "儿童常用药(退烧药、止泻药、体温计)",
+          "category": "must_have"
+        },
+        {
+          "name": "便携婴儿推车/腰凳",
+          "category": "recommended"
+        },
+        {
+          "name": "儿童餐具/围兜",
+          "category": "recommended"
+        },
+        {
+          "name": "安抚玩具/绘本",
+          "category": "optional"
+        },
+        {
+          "name": "大量湿巾/柔纸巾",
+          "category": "must_have"
+        },
+        {
+          "name": "便携奶瓶刷/清洗剂",
+          "category": "optional"
+        },
+        {
+          "name": "儿童专用防晒霜",
+          "category": "must_have"
+        },
+        {
+          "name": "儿童备用衣物(易脏易更换)",
+          "category": "must_have"
+        },
+        {
+          "name": "便携小马桶/一次性马桶垫",
+          "category": "optional"
+        },
+        {
+          "name": "儿童安全锁/门卡",
+          "category": "optional"
+        },
+        {
+          "name": "便携儿童餐椅",
+          "category": "optional"
+        },
+        {
+          "name": "防走失绳/防走失背包",
+          "category": "recommended"
+        },
+        {
+          "name": "儿童牙刷牙膏",
+          "category": "must_have"
+        },
+        {
+          "name": "卡通创可贴",
+          "category": "optional"
+        }
+      ]
+    },
+    "pet_friendly": {
+      "trigger": ["携带宠物出行", "猫狗随行"],
+      "items": [
+        {
+          "name": "宠物粮、饮水及食碗",
+          "category": "must_have"
+        },
+        {
+          "name": "牵引绳/胸背带",
+          "category": "must_have"
+        },
+        {
+          "name": "宠物拾便袋",
+          "category": "must_have"
+        },
+        {
+          "name": "宠物常用药品",
+          "category": "recommended"
+        },
+        {
+          "name": "宠物玩具/安抚用品",
+          "category": "optional"
+        },
+        {
+          "name": "宠物尿垫",
+          "category": "recommended"
+        },
+        {
+          "name": "宠物航空箱/便携外出包",
+          "category": "must_have"
+        },
+        {
+          "name": "宠物专用湿巾",
+          "category": "recommended"
+        },
+        {
+          "name": "宠物证件、疫苗记录本",
+          "category": "must_have"
+        }
+      ]
+    },
+    "digital_nomad": {
+      "trigger": ["远程办公", "数字游民", "长居办公", "SOHO出行"],
+      "items": [
+        {
+          "name": "降噪耳机",
+          "category": "recommended"
+        },
+        {
+          "name": "笔记本电脑支架",
+          "category": "optional"
+        },
+        {
+          "name": "拓展坞",
+          "category": "recommended"
+        },
+        {
+          "name": "随身Wi-Fi/流量卡",
+          "category": "must_have"
+        },
+        {
+          "name": "有线/无线鼠标",
+          "category": "recommended"
+        },
+        {
+          "name": "便携键盘",
+          "category": "optional"
+        },
+        {
+          "name": "文件收纳包/文件夹",
+          "category": "recommended"
+        },
+        {
+          "name": "便携显示器",
+          "category": "optional"
+        }
+      ]
+    },
+    "road_trip": {
+      "trigger": ["自驾出行", "租车旅行", "公路旅行"],
+      "items": [
+        {
+          "name": "驾驶证/车辆行驶证",
+          "category": "must_have"
+        },
+        {
+          "name": "车载手机支架",
+          "category": "must_have"
+        },
+        {
+          "name": "车载充电器/车载逆变器",
+          "category": "must_have"
+        },
+        {
+          "name": "车载充气泵/应急启动电源",
+          "category": "recommended"
+        },
+        {
+          "name": "驾驶专用墨镜",
+          "category": "must_have"
+        },
+        {
+          "name": "车载颈枕/腰靠",
+          "category": "optional"
+        },
+        {
+          "name": "车载垃圾袋",
+          "category": "optional"
+        },
+        {
+          "name": "提前下载离线地图",
+          "category": "must_have"
+        },
+        {
+          "name": "车载吸尘器",
+          "category": "optional"
+        },
+        {
+          "name": "车载应急工具包",
+          "category": "recommended"
+        },
+        {
+          "name": "车载冰箱",
+          "category": "optional"
+        },
+        {
+          "name": "车载充气床",
+          "category": "optional"
+        }
+      ]
+    },
+    "red_eye": {
+      "trigger": ["红眼航班", "夜间长途车", "卧铺出行", "过夜交通"],
+      "items": [
+        {
+          "name": "充气脚垫",
+          "category": "optional"
+        },
+        {
+          "name": "厚袜子/薄外套(夜间防寒)",
+          "category": "recommended"
+        },
+        {
+          "name": "便携洗漱小样(晨间使用)",
+          "category": "recommended"
+        },
+        {
+          "name": "隐形眼镜盒及护理液",
+          "category": "optional"
+        },
+        {
+          "name": "蒸汽眼罩",
+          "category": "recommended"
+        },
+        {
+          "name": "耳塞/降噪耳机",
+          "category": "must_have"
+        },
+        {
+          "name": "保湿喷雾",
+          "category": "optional"
+        },
+        {
+          "name": "漱口水/口香糖",
+          "category": "recommended"
+        }
+      ]
+    },
+    "cruise": {
+      "trigger": ["邮轮出行", "轮船旅行", "航海游玩"],
+      "items": [
+        {
+          "name": "正式晚宴着装",
+          "category": "recommended"
+        },
+        {
+          "name": "晕船药",
+          "category": "must_have"
+        },
+        {
+          "name": "磁吸挂钩(邮轮墙面使用)",
+          "category": "optional"
+        },
+        {
+          "name": "泳衣",
+          "category": "recommended"
+        },
+        {
+          "name": "防水手机袋",
+          "category": "recommended"
+        },
+        {
+          "name": "便携望远镜",
+          "category": "optional"
+        },
+        {
+          "name": "防晒衣",
+          "category": "recommended"
+        }
+      ]
+    },
+    "temple_religious": {
+      "trigger": ["寺庙", "教堂", "宗教场所", "祈福朝圣"],
+      "items": [
+        {
+          "name": "得体服饰(不露肩、不露膝，优先长裤/长裙)",
+          "category": "must_have"
+        },
+        {
+          "name": "小额零钱(捐赠、香火使用)",
+          "category": "recommended"
+        },
+        {
+          "name": "防滑易脱鞋履",
+          "category": "recommended"
+        },
+        {
+          "name": "素色围巾/披肩",
+          "category": "optional"
+        },
+        {
+          "name": "经书/念珠",
+          "category": "optional"
+        },
+        {
+          "name": "便携跪垫",
+          "category": "optional"
+        },
+        {
+          "name": "免洗洗手液",
+          "category": "recommended"
+        }
+      ]
+    },
+    "nightlife": {
+      "trigger": ["酒吧", "夜店", "演出", "音乐会", "Livehouse"],
+      "items": [
+        {
+          "name": "休闲穿搭/替换衣物",
+          "category": "recommended"
+        },
+        {
+          "name": "专业降噪耳塞",
+          "category": "optional"
+        },
+        {
+          "name": "便携补妆包",
+          "category": "optional"
+        },
+        {
+          "name": "充电宝(夜间设备耗电快)",
+          "category": "must_have"
+        },
+        {
+          "name": "小瓶香水/止汗剂",
+          "category": "optional"
+        },
+        {
+          "name": "便携漱口水",
+          "category": "optional"
+        },
+        {
+          "name": "亮片/身体高光",
+          "category": "optional"
+        }
+      ]
+    },
+    "special_forces": {
+      "trigger": ["特种兵式旅游", "高强度暴走", "短时多景点打卡"],
+      "items": [
+        {
+          "name": "舒适跑鞋(长途暴走专用)",
+          "category": "must_have"
+        },
+        {
+          "name": "双份大容量充电宝",
+          "category": "must_have"
+        },
+        {
+          "name": "功能饮料/能量胶",
+          "category": "recommended"
+        },
+        {
+          "name": "蒸汽眼罩",
+          "category": "optional"
+        },
+        {
+          "name": "轻便双肩包",
+          "category": "must_have"
+        },
+        {
+          "name": "一次性内裤/一次性毛巾",
+          "category": "recommended"
+        },
+        {
+          "name": "咖啡/提神饮品",
+          "category": "optional"
+        }
+      ]
+    },
+    "foodie": {
+      "trigger": ["美食探店", "小吃街游玩", "吃货出行"],
+      "items": [
+        {
+          "name": "健胃消食片",
+          "category": "recommended"
+        },
+        {
+          "name": "止泻药(黄连素/蒙脱石散)",
+          "category": "must_have"
+        },
+        {
+          "name": "便携餐具",
+          "category": "optional"
+        },
+        {
+          "name": "衣物去渍笔(防食物污渍)",
+          "category": "optional"
+        },
+        {
+          "name": "保温杯(饮用热水)",
+          "category": "optional"
+        },
+        {
+          "name": "口腔喷雾/薄荷糖",
+          "category": "optional"
+        }
+      ]
+    }
+  },
+  "health_medical": {
+    "description": "出行专属医疗健康补充物品",
+    "items": [
+      {
+        "name": "晕车药/晕车贴",
+        "category": "must_have"
+      },
+      {
+        "name": "肠胃类药品(黄连素/蒙脱石散)",
+        "category": "must_have"
+      },
+      {
+        "name": "感冒药/退烧药",
+        "category": "must_have"
+      },
+      {
+        "name": "创可贴/碘伏棉签",
+        "category": "recommended"
+      },
+      {
+        "name": "抗过敏药物(氯雷他定等)",
+        "category": "optional"
+      },
+      {
+        "name": "润喉糖",
+        "category": "optional"
+      },
+      {
+        "name": "人工泪液/眼药水",
+        "category": "optional"
+      },
+      {
+        "name": "便携体温计",
+        "category": "recommended"
+      },
+      {
+        "name": "血氧仪(高原、老人出行备用)",
+        "category": "optional"
+      },
+      {
+        "name": "个人特殊处方药",
+        "category": "must_have"
+      },
+      {
+        "name": "蚊虫叮咬止痒药膏",
+        "category": "recommended"
+      },
+      {
+        "name": "女性卫生用品",
+        "category": "must_have"
+      }
+    ]
+  },
+  "hotel_accommodation": {
+    "description": "提升酒店/民宿住宿卫生与舒适度的物品",
+    "items": [
+      {
+        "name": "一次性马桶垫",
+        "category": "recommended"
+      },
+      {
+        "name": "隔脏睡袋/一次性床单",
+        "category": "optional"
+      },
+      {
+        "name": "便携折叠烧水壶",
+        "category": "optional"
+      },
+      {
+        "name": "多功能便携洗漱包",
+        "category": "recommended"
+      },
+      {
+        "name": "一次性浴巾/毛巾",
+        "category": "recommended"
+      },
+      {
+        "name": "便携衣架",
+        "category": "optional"
+      },
+      {
+        "name": "阻门器/便携防盗锁",
+        "category": "optional"
+      },
+      {
+        "name": "便携洗衣液/肥皂片",
+        "category": "optional"
+      },
+      {
+        "name": "隔音耳塞",
+        "category": "recommended"
+      },
+      {
+        "name": "遮光眼罩",
+        "category": "recommended"
+      }
+    ]
+  },
+  "seasonal_festival": {
+    "description": "特定季节、节日出行补充物品",
+    "items": [
+      {
+        "name": "圣诞帽/节日装饰用品",
+        "category": "optional"
+      },
+      {
+        "name": "红包/利是封",
+        "category": "optional"
+      },
+      {
+        "name": "冬季保暖手套",
+        "category": "recommended"
+      },
+      {
+        "name": "暖手宝",
+        "category": "optional"
+      },
+      {
+        "name": "夏季防晒霜",
+        "category": "must_have"
+      },
+      {
+        "name": "夏季驱蚊水",
+        "category": "must_have"
+      },
+      {
+        "name": "雨季雨具",
+        "category": "must_have"
+      },
+      {
+        "name": "冬季保暖内衣",
+        "category": "must_have"
+      }
+    ]
+  },
+  "duration_rules": {
+    "description": "根据出行时长动态调整物品数量的规则",
+    "rules": [
+      {
+        "duration": "1-3天",
+        "description": "短途出行，以精简为主",
+        "adjustments": [
+          {
+            "item": "衣物",
+            "quantity": "出行天数+1套备用"
+          },
+          {
+            "item": "洗漱用品",
+            "quantity": "旅行小样/便携装"
+          },
+          {
+            "item": "药品",
+            "quantity": "基础急救包"
+          }
+        ]
+      },
+      {
+        "duration": "4-7天",
+        "description": "中途出行，预留换洗空间",
+        "adjustments": [
+          {
+            "item": "衣物",
+            "quantity": "出行天数+2套备用，可规划就地洗衣"
+          },
+          {
+            "item": "洗漱用品",
+            "quantity": "标准旅行装"
+          },
+          {
+            "item": "药品",
+            "quantity": "完整急救包+个人常用药"
+          }
+        ]
+      },
+      {
+        "duration": "8-14天",
+        "description": "长途出行，兼顾洗衣与物资补给",
+        "adjustments": [
+          {
+            "item": "衣物",
+            "quantity": "按7天用量准备，规划定期洗衣"
+          },
+          {
+            "item": "洗漱用品",
+            "quantity": "大瓶装或当地采购"
+          },
+          {
+            "item": "药品",
+            "quantity": "足量常用药+完整急救包"
+          }
+        ]
+      },
+      {
+        "duration": "15天以上",
+        "description": "超长途出行，优先当地采购补给",
+        "adjustments": [
+          {
+            "item": "衣物",
+            "quantity": "按7-10天用量准备，依靠洗衣更换"
+          },
+          {
+            "item": "洗漱用品",
+            "quantity": "以当地采购为主"
+          },
+          {
+            "item": "药品",
+            "quantity": "处方药足量携带，其余当地采购"
+          }
+        ]
+      }
+    ]
+  }
+}
