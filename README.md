@@ -2,22 +2,6 @@
 
 基于 **LangChain Agent + Streamlit + MCP + RAG** 的智能旅行规划系统，结合双模型协作（DeepSeek R1 + Qwen3）、知识检索和实时数据查询，为用户提供智能化的旅行方案。
 
-> **架构升级**: 已从 LangGraph 迁移到 **LangChain Agent**，无递归限制，支持复杂多目的地行程规划。
-
-## 📋 目录
-
-- [项目简介](#项目简介)
-- [核心功能](#核心功能)
-- [技术架构](#技术架构)
-- [系统要求](#系统要求)
-- [安装部署](#安装部署)
-- [使用指南](#使用指南)
-- [数据库管理](#数据库管理)
-- [项目结构](#项目结构)
-- [API 接口](#api-接口)
-- [故障排查](#故障排查)
-
----
 
 ## 🎯 项目简介
 
@@ -77,7 +61,6 @@
 - 生成每日详细行程
 - 计算预算分配（交通、住宿、餐饮、门票）
 
----
 
 ## 🏗️ 技术架构
 
@@ -104,13 +87,6 @@ LangChain Agent + 预分析层
 └── [Qwen3主导模式]           # 简单场景
     ├── ReAct Loop            # Qwen3自主决策调用工具
     └── synthesizer_node      # 生成最终方案
-```
-
-**关键特性**:
-- ✅ **无递归限制**: 从 LangGraph 迁移到 LangChain Agent，支持任意长度的query_plan
-- ✅ **自动重试**: MCP工具调用失败自动重试2次（SSE连接保护）
-- ✅ **超时保护**: 12306查询90秒超时，防止长时间阻塞
-- ✅ **错误恢复**: 单个工具失败不影响整体流程
 
 ### 核心技术栈
 
@@ -142,39 +118,7 @@ LangChain Agent + 预分析层
 
 ---
 
-## 🔑 API 密钥获取
-
-### 1. DeepSeek API Key
-
-**用途**：DeepSeek R1 模型用于复杂推理和优化任务
-
-**获取步骤**：
-
-1. 访问 [DeepSeek 开放平台](https://platform.deepseek.com/)
-2. 注册账号并登录
-3. 进入「API Keys」页面
-4. 点击「创建新密钥」
-5. 复制生成的 API Key（格式：`sk-xxxxxxxxxxxxxxxx`）
-
-**费用**：按 Token 使用量计费，新用户通常有免费额度
-
-### 2. DashScope API Key（阿里云）
-
-**用途**：Qwen3 模型和文本嵌入（text-embedding-v3）
-
-**获取步骤**：
-1. 访问 [阿里云 DashScope](https://dashscope.aliyun.com/)
-2. 使用阿里云账号登录（需要实名认证）
-3. 进入「API-KEY 管理」
-4. 创建新的 API Key
-5. 复制生成的 API Key（格式：`sk-xxxxxxxxxxxxxxxx`）
-
-**费用**：
-
-- Qwen3 模型：按 Token 计费，有免费额度
-- 文本嵌入：按调用次数计费，新用户有免费额度
-
-### 3. MCP 服务器配置
+### MCP 服务器配置
 
 **MCP（Model Context Protocol）** 是连接外部工具的协议。本项目使用以下 MCP 服务器：
 
@@ -201,22 +145,11 @@ LangChain Agent + 预分析层
    - 功能：查询航班信息
 
 #### 如何获取 MCP 服务器 URL：
-
-**方式1：使用 ModelScope 提供的公开服务**
+使用 ModelScope 提供的公开服务**
 
 1. 访问 [ModelScope MCP 广场](https://www.modelscope.cn/)
 2. 搜索对应的 MCP 服务（如「12306 MCP」、「高德地图 MCP」）
 3. 获取服务的 SSE 接口地址
-
-**方式2：自己部署 MCP 服务器**
-1. 从 GitHub 获取 MCP 服务器源码
-2. 按照服务器文档部署到自己的服务器
-3. 使用自己的服务器地址
-
-**注意**：
-- MCP 服务器 URL 通常以 `/sse` 结尾（Server-Sent Events）
-- 某些 MCP 服务可能需要额外的 API Key（如高德地图需要高德开放平台 Key）
-- 建议使用稳定的服务提供商，避免服务中断
 
 ---
 
@@ -233,14 +166,10 @@ cd "agentic RAG"
 
 #### 2.1 安装依赖
 
-**推荐方式**（支持开发模式，方便调试）：
 ```bash
 cd aggentic_RAG
 pip install -e .
 ```
-
-或者使用 requirements.txt：
-
 ```bash
 pip install -r requirements.txt
 ```
@@ -409,81 +338,7 @@ python check_mcp_health.py
 - 💰 预算分配明细
 - 💡 特别建议（老人/儿童友好提示）
 
-### 🧠 DeepSeek R1 复杂推理触发条件
 
-**DeepSeek R1** 仅在**复杂场景**下才会被调用，以控制成本和提高效率。
-
-#### 什么时候会调用 R1？
-
-系统在信息提取阶段会自动判断是否需要复杂推理，满足以下 **任意一个条件** 就会设置 `needs_deep_analysis=true`：
-
-1. **复杂的多城市路线**
-   - 示例：“上海 → 苏州 → 杭州 → 南京，5天”
-   - 需要：路线优化、时间分配
-
-2. **紧张的预算优化**
-   - 示例：“4人去苏州3天，总预算1500元”（人均375元/天）
-   - 需要：交通、住宿、餐饮、门票的精细优化
-
-3. **多重冲突的约束条件**
-   - 示例：“带着两个70岁老人和一个5岁孩子，时间只有1天，要去3个景点”
-   - 需要：平衡老人体力、孩子兴趣、时间限制
-
-4. **复杂的优化问题**
-   - 示例：“最省钱的方案”、“最快到达的路线”、“最多景点的行程”
-   - 需要：多目标优化、权衡分析
-
-#### 什么时候不会调用 R1？
-
-大多数普通场景只需要 **Qwen3** 就能处理，**不会调用 R1**：
-
-- ✅ 简单查询：“苏州有什么好玩的？”
-- ✅ 单城市、充裕预算：“上海去苏州2天，预算3000元”
-- ✅ 没有特殊约束：“两个成年人去杭州3天”
-
-#### 如何验证 R1 是否被调用？
-
-查看 Streamlit 后台日志（运行 `streamlit run app.py` 的终端窗口）：
-
-如果看到以下日志，说明 R1 被调用了：
-```
-📊 预分析结果: {..., 'needs_deep_analysis': True, ...}
-🌍 检测到多目的地场景: comma_separated_2
-
-🧠 R1 主导模式: multi_destination
-
-🧠 [r1_analysis] 深度分析调用: 用户计划于...
-  R1分析完成，返回 1771 字符
-```
-
-或者在 Streamlit UI 中看到：
-```
-🌍 检测到多目的地行程，将调用深度路线优化...
-```
-
-#### R1 调用示例
-
-**会调用 R1 的查询**：
-```
-用户：我带2个老人和1个儿童，从北京出发，去苏州、4天，预算2500元，
-     老人不能走太多路，孩子喜欢动物园，给我最省钱的方案。
-
-系统：⚠️ 检测到复杂场景：
-      - 紧张预算（4人4天只有2500元）
-      - 特殊约束（老人体力 + 儿童兴趣）
-      - 优化目标（最省钱）
-      → 调用 DeepSeek R1 进行深度分析...
-```
-
-**不会调用 R1 的查询**：
-```
-用户：我想从上海去苏州玩2天，预算1500元，明天出发。
-
-系统：✅ 普通场景，使用 Qwen3 处理
-      → 直接查询车票、酒店、天气，生成方案
-```
-
----
 
 ## 🗄️ 数据库管理
 
@@ -497,9 +352,8 @@ aggentic_RAG/data/travel_vectordb/
 
 ### 导入数据
 
-本项目提供 **两种** 文档导入方式：
 
-#### 方式1：Streamlit UI 上传（推荐）
+#### Streamlit UI 上传
 
 1. 启动应用：`streamlit run app.py`
 2. 在左侧边栏找到 **"📚 知识库管理"** 区域
@@ -520,43 +374,6 @@ aggentic_RAG/data/travel_vectordb/
 - 🎯 简单直观，无需写代码
 - 📊 实时反馈处理状态
 - 🔄 自动去重（基于 UUID）
-
-#### 方式2：命令行批量导入（适合大量文档）
-
-1. 将旅游攻略文档放入 `data/travel_docs/` 目录：
-   ```bash
-   cd aggentic_RAG
-   mkdir -p data/travel_docs
-   # 复制你的文档到 data/travel_docs/
-   ```
-
-2. 打开 Python REPL：
-   ```bash
-   python
-   ```
-
-3. 执行导入脚本：
-   ```python
-   from travel_agent.tools.rag_tool import TravelRAGTool
-   
-   # 创建 RAG 工具实例
-   rag_tool = TravelRAGTool()
-   
-   # 导入数据（自动生成向量）
-   rag_tool.build_knowledge_base(
-       data_dir="./data/travel_docs",
-       force_recreate=False  # False=追加模式，True=重建数据库
-   )
-   
-   print("数据导入完成！")
-   ```
-
-**优点**：
-- 📦 适合批量处理数百上千个文档
-- ⚙️ 支持自定义分块参数
-- 📄 适合脚本化和自动化场景
-
----
 
 ### 自定义分块参数（可选）
 
@@ -850,33 +667,3 @@ async def my_custom_node(state: TravelPlanState) -> Dict[str, Any]:
 ```
 
 **注意**: 当前系统使用 LangChain Agent，不需要手动编排节点。Agent 会自动决定调用顺序。
-
----
-
-## 🤝 贡献指南
-
-欢迎提交 Issue 和 Pull Request！
-
-1. Fork 本项目
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 开启 Pull Request
-
----
-
-## 📄 许可证
-
-本项目采用 MIT 许可证。
-
----
-
-## 📧 联系方式
-
-该项目Created by Alex，如有问题或建议，请提交 Issue 或联系项目维护者。
-
-**项目地址**: [https://github.com/alexlmoney83-oss/travel-planning-agent]
-
----
-
-**祝您使用愉快！🎉**
